@@ -1,0 +1,9 @@
+{
+  "Beispiellampe": "Example Lamp",
+  "Schaltet Lampen mit einer einfachen Web-Schnittstelle im Heimnetz.": "Switches lamps with a simple web interface in your home network.",
+  "Adresse der Lampe": "Address of the lamp",
+  "Zum Beispiel 192.168.178.40": "For example 192.168.178.40",
+  "Lampe": "Lamp",
+  "Die Lampe antwortet nicht": "The lamp isn't responding",
+  "Die Lampe meldet Fehler {0}": "The lamp reports error {0}"
+}

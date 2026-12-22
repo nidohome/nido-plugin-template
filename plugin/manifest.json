@@ -1,0 +1,13 @@
+{
+  "id": "example-lamp",
+  "name": "Beispiellampe",
+  "version": "1.0.0",
+  "author": "Your name",
+  "description": "Schaltet Lampen mit einer einfachen Web-Schnittstelle im Heimnetz.",
+  "kind": "integration",
+  "permissions": ["network"],
+  "main": "index.mjs",
+  "config": [
+    { "key": "ip", "label": "Adresse der Lampe", "type": "text", "hint": "Zum Beispiel 192.168.178.40" }
+  ]
+}
