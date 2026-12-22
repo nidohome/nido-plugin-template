@@ -1,6 +1,6 @@
 # Nido Plugin Template
 
-Start here to build a plugin for [Nido](https://nidohome.io), the self-hosted smart home. The example connects a lamp with a small web interface.
+Start here to build a plugin for [Nido](https://nidohome.org), the self-hosted smart home. The example connects a lamp with a small web interface.
 
 ```
 plugin/
