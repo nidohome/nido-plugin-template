@@ -41,3 +41,7 @@ Most assistants pick up `AGENTS.md` on their own.
 5. In Nido, open **Erweiterungen** (Extensions) in the admin area, choose **Datei installieren** (Install file) and pick the `.nido` file.
 
 For an update, raise the `version`, pack again and install the new file.
+
+## License
+
+[MIT](LICENSE). Your plugin is yours, pick any license you like.
