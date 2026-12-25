@@ -38,7 +38,7 @@ Most assistants pick up `AGENTS.md` on their own.
    node pack.mjs
    ```
 
-5. In Nido, open **Erweiterungen** (Extensions) in the admin area, choose **Datei installieren** (Install file) and pick the `.nido` file.
+5. In Nido, open **Extensions** in the admin area, choose **Install file** and pick the `.nido` file.
 
 For an update, raise the `version`, pack again and install the new file.
 
